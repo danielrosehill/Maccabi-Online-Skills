@@ -13,6 +13,8 @@ export), keep the session open:
 
 ## Observed
 
+- 2026-12-06 14:12: keep-alive v0.1 installed in Daniel's Tampermonkey BETA, confirmed by the console line `[maccabi-keep-alive] active` on /sonline/homepage/. The dialog-click part is still untested.
+
 - 2026-12-06: about 15 min of continuous agent activity, no idle dialog. The member was later signed out during a long idle stretch (dialog not captured).
 - 2026-12-06: Chrome not signed in. `/sonline/...` redirected to `mac.maccabi4u.co.il/login`
   (H1 `כניסה לאזור האישי`, asks for the ID number). This is the "not signed in" case in the preflight.
