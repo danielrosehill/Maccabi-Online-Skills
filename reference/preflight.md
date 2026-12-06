@@ -35,6 +35,11 @@ Wait 3–5 seconds after navigation, then read the H1 and classify:
 | No H1 / empty main area | Not hydrated yet | Wait and re-read once or twice. An empty read is not an empty result. |
 | A different H1 | UI changed | Stop: `CHANGED: expected H1 '<h1>' on <route id>, got '<actual>'`. |
 
+## 3b. Long jobs
+
+For long jobs, see `reference/session.md` (keep-alive userscript, re-checking after pauses). A redirect to
+`mac.maccabi4u.co.il/login` (H1 `כניסה לאזור האישי`) means not signed in.
+
 ## 4. Whose record is this?
 
 The account can carry linked family members. The header button
