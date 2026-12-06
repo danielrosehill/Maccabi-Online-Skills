@@ -6,6 +6,8 @@
 // @match        https://online.maccabi4u.co.il/*
 // @run-at       document-idle
 // @grant        none
+// @updateURL    https://raw.githubusercontent.com/danielrosehill/Maccabi-Online-Skills/main/userscripts/maccabi-keep-alive.user.js
+// @downloadURL  https://raw.githubusercontent.com/danielrosehill/Maccabi-Online-Skills/main/userscripts/maccabi-keep-alive.user.js
 // ==/UserScript==
 (function () {
   'use strict';
