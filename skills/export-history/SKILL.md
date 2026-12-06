@@ -14,7 +14,7 @@ skill usually wraps this one). Read only: never submit a form (the legacy pages 
 
 ## Before starting
 
-- **Session:** install the keep-alive userscript (`reference/session.md`, via `userscript-development:install-userscript`).
+- **Session:** install the keep-alive userscript (`reference/session.md`, via `user-scripts:install-userscript`).
   A redirect to `mac.maccabi4u.co.il/login` means stop and ask the member to sign in.
 - **Downloads:** ask the member to allow *Automatic downloads* for `online.maccabi4u.co.il` (Chrome → Site settings).
   Without it, Chrome saves only the first scripted download and silently blocks the rest. Find out where Chrome saves

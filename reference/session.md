@@ -4,7 +4,7 @@ The portal signs you out after a period of inactivity (length not measured yet),
 member's ID and a one-time code. Agents never log in (see preflight). For long jobs (a full history
 export), keep the session open:
 
-1. **Userscript** (install: `userscript-development:install-userscript` with the raw URL `https://raw.githubusercontent.com/danielrosehill/Maccabi-Online-Skills/main/userscripts/maccabi-keep-alive.user.js`) `userscripts/maccabi-keep-alive.user.js`, for Tampermonkey or Violentmonkey in the user's Chrome. It clicks the
+1. **Userscript** (install: `user-scripts:install-userscript` with the raw URL `https://raw.githubusercontent.com/danielrosehill/Maccabi-Online-Skills/main/userscripts/maccabi-keep-alive.user.js`) `userscripts/maccabi-keep-alive.user.js`, for Tampermonkey or Violentmonkey in the user's Chrome. It clicks the
    "stay signed in" button on the idle dialog, and every 4 min it nudges the idle timer and pings the current page.
    **The dialog's text and selectors haven't been verified yet** (2026-12-06). When an agent sees the dialog, it should record the H1/body text
    and the button label here and update the script's regexes.

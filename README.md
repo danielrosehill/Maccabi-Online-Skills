@@ -20,7 +20,7 @@ confirm them.
   using a skill. The skills do not log in, and never handle passwords or one-time
   codes. (Login support may come later.)
 - Claude in Chrome connected to that browser.
-- Optional: the `kde-agent-workspace` plugin, to keep browsing on the agent's own
+- Optional: the `kde-plasma` plugin (agent workspace skills), to keep browsing on the agent's own
   desktop.
 
 ## Install
