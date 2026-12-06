@@ -13,5 +13,6 @@ export), keep the session open:
 
 ## Observed
 
+- 2026-12-06: about 15 min of continuous agent activity, no idle dialog. The member was later signed out during a long idle stretch (dialog not captured).
 - 2026-12-06: Chrome not signed in. `/sonline/...` redirected to `mac.maccabi4u.co.il/login`
   (H1 `כניסה לאזור האישי`, asks for the ID number). This is the "not signed in" case in the preflight.

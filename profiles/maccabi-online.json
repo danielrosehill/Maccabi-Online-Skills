@@ -11,7 +11,7 @@
     "login": "Out of scope for this version. The user signs in themselves; skills assume an authenticated Chrome profile.",
     "signed_in_signals": [
       "header shows a 'התנתקות' (log out) link",
-      "header shows the patient switcher button whose text starts 'מציג פרטים של'"
+      "header shows the patient switcher button whose text starts 'הצג פרטים של (was מציג פרטים של before 2026-12-06)'"
     ],
     "not_signed_in_signals": [
       "redirect to a login page (URL or H1 mentions כניסה / login)",

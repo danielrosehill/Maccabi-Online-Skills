@@ -42,6 +42,8 @@ For long jobs, see `reference/session.md` (keep-alive userscript, re-checking af
 
 ## 4. Whose record is this?
 
+(2026-12-06: the switcher button now reads `הצג פרטים של`; the current member's option is labelled `<name>, מוצג כעת`.)
+
 The account can carry linked family members. The header button
 `מציג פרטים של <first name>` and the H1 suffix (` - <first name>`) say whose record
 is shown (vaccinations has no suffix; read the switcher instead).
